@@ -1,0 +1,15 @@
+runConfig:
+  runtime: nodejs20
+  cpu: 1
+  memoryMiB: 512
+  concurrency: 80
+
+env:
+  - variable: DEEPSEEK_API_KEY
+    secret: DEEPSEEK_API_KEY
+  - variable: GOOGLE_SHEET_ID
+    secret: GOOGLE_SHEET_ID
+  - variable: GOOGLE_SHEET_TAB_NAME
+    value: "June 2026"
+  - variable: GOOGLE_SERVICE_ACCOUNT_JSON
+    secret: GOOGLE_SERVICE_ACCOUNT_JSON

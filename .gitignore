@@ -28,9 +28,20 @@ yarn-error.log*
 # local env files
 .env*.local
 
+# settings data (contains user budget, not for source control)
+src/data/settings.json
+
 # vercel
 .vercel
+
+# firebase (contains deploy cache + plaintext secrets)
+.firebase/
+
+# service account credentials
+project-*.json
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
